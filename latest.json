@@ -1,11 +1,11 @@
 {
-  "version": "1.11.24",
-  "notes": "- 휴대폰 받은함에 작업 완료·실패 카드. 앱을 닫아 둔 동안 끝난 실행도 보이고, 세션을 열거나 확인을 누르면 사라진다\n- 휴대폰 세션 목록의 점을 PC 기록으로 정한다. 끝났고 안 본 세션은 초록, 실패는 빨강\n- 휴대폰 하단 바 맨 오른쪽에 뒤로 버튼. 뒤로가기 동작과 같고 최상위에서는 종료를 확인한다\n- 휴대폰 하단 바 디자인 변경. 선택한 탭 아이콘 뒤에 옅은 알약 표시, 다섯 칸 같은 폭\n- 휴대폰에서 파일 첨부·사진 촬영을 메시지와 함께 보낸다. 새 세션에서도 고를 수 있다\n- 휴대폰 대화 화면에 승인 카드와 서브에이전트 진행(상태·도는 도구·도구 수·경과)을 보인다\n- 휴대폰 대화의 서브에이전트 답을 위임 자리의 접이식 줄로 묶는다. 본문에 길게 쏟아지지 않는다\n- 휴대폰 실행 탭 맨 위에 계정 한도와 오늘 사용량. 실행 행 첫 줄은 세션 제목이다\n- 휴대폰 세션 목록에 에이전트·프로젝트 이름 줄\n- 받은함 위 Tailscale 안내 카드는 상시 연결 설정 순서를 보인다(Android 항상 켜진 VPN, iPhone VPN On Demand)\n- 설치한 휴대폰 앱에 상태 표시줄과 버튼 줄을 보인다. 버튼 줄 색은 테마를 따른다\n- 도구 줄 요약에 스킬 이름과 내장 도구 인자를 싣는다\n- 수정: 휴대폰에서 만든 새 세션의 제목이 New Chat으로 남던 문제\n- 수정: 새 세션 첫 메시지를 보낸 뒤 나갔다가 다시 열면 첫 메시지를 다시 보내던 문제",
-  "pub_date": "2026-11-27T04:16:01.462Z",
+  "version": "1.11.25",
+  "notes": "- 도구·MCP 서버·스킬·에이전트를 항목마다 상시·검색·차단 세 상태로 정한다. 종류별 전체 적용이 있고, 정하지 않은 항목은 검색이다\n- 검색 상태의 도구는 모델이 찾아서 부른다. 실행 중 도구 목록이 바뀌지 않는다\n- MCP 서버의 도구 목록을 디스크에 보관한다. 연결하지 않은 서버의 도구도 검색되고 부를 때 연결한다\n- MCP 2026-07-28 규격 서버 지원. 서버마다 규격 세대를 판정해 연결하고 관리 창에 규격 버전을 보인다\n- 서버가 정한 유효 기간이 지난 도구 목록을 미리보기와 도구 탭에 표시한다\n- MCP 도구 호출이 빨라졌다. 호출 전 목록 재조회와 호출마다의 프로세스 점검을 없앴다\n- 사용자별 키를 쓰는 MCP 서버는 사용자마다 따로 연결한다\n- 프로필에서 키를 저장하면 그 키를 기다리던 MCP 서버를 연결한다. Supabase 토큰은 저장할 때 검증한다\n- 번들 에이전트를 편집할 수 있고 업데이트를 골라서 받는다\n- 채팅 응답이 블록 단위로 차례로 나타난다. 시간 열을 정렬하고 도구 묶음에 합계를 보인다\n- 앱 종료가 빨라졌다. 종료·업데이트 전에 남은 기록을 디스크에 쓴다\n- 도구 결과를 세션 폴더에 둔다. 저장이 빨라졌고 최근 결과 순서가 정확하다\n- 수정: 낡은 도구 목록 때문에 MCP 도구의 정상 결과를 버리고 다시 부르던 문제\n- 수정: 에이전트 복제와 파일 탐색기의 복사·이동이 세션을 함께 옮겨 같은 세션이 두 곳에 생기던 문제\n- 수정: 휴지통을 비우는 중에 되살린 세션이 지워지던 문제\n- 수정: 저장 중에 읽은 에이전트·프로젝트·세션이 없는 것으로 보이던 문제\n- 수정: 삭제한 세션 폴더가 늦은 쓰기로 되살아나던 문제\n- 수정: 모델이 거절한 응답을 빈 응답으로 보고 다시 보내던 문제\n- 수정: 에이전트 삭제·복원·복제·가져오기 실패를 사유와 함께 알린다\n- 수정: 백그라운드로 끝난 결과가 원래 채팅 행에 표시되지 않던 문제\n- 수정: DOCX 미리보기의 쪽 나눔·너비·표 열 너비\n- 수정: 채팅 파일 목록의 공백 경로와 긴 파일명 넘침",
+  "pub_date": "2026-12-02T02:44:07.748Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcnhXY1JEUHpmWFQxM0VDWXAycThrTnBGZWtEKzJ3d0hJaDBsVmlnejVCZjFKQ3cxVm90cVpTcnFDMk1UTlJrcHV0T3VWZW4yTTZaamNNaGZBVVNIYUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzUyOTU0CWZpbGU6QWdlbnRMaW5rXzEuMTEuMjRfeDY0LXNldHVwLmV4ZQpBVGRzYVBhV2NMU3QxdlErMkY1ZmNzK0RNcWZNT2hkQnNLYWE4OHdidTg5Zy9SZStYUXJVVHE0OHh2a1hIQzZpWElSWUdrelNMQVpuOElJYytxSUdEQT09Cg==",
-      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.24/AgentLink_1.11.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcjhiVmh6L3dZZmZ0TjJkUEJUVzAwM3poWXV2UEs3Ykl4SGh4ZEo1MFUyNHRHRG9PcnpWRjVUTG9iZFFMQkx1SkVNOG1xYU95VDRpYlpIRnA5ZCtQWkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTc5MzkwCWZpbGU6QWdlbnRMaW5rXzEuMTEuMjVfeDY0LXNldHVwLmV4ZQppWlc4OXFDaEhjQkRqRG5QQWlZRDg5OVB6Sm5KYWs4N1ZKS241SThiR1hYYWhOMlZqQWJRUm5xRUhuc3VoRGp4SGszb1FZM3BGdTNXUnBaQjdpRkFBQT09Cg==",
+      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.25/AgentLink_1.11.25_x64-setup.exe"
     }
   }
 }
