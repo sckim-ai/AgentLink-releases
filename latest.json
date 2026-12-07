@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "notes": "자동 업데이트가 추가되었습니다. 새 버전이 나오면 앱에서 바로 알려드리며, 좌하단 계정 메뉴의 '업데이트 확인'으로 직접 확인할 수도 있습니다. 이번 버전에는 CLI 에이전트 worktree 격리와 Codex 승인 요청 처리가 함께 들어갔습니다.",
-  "pub_date": "2026-08-11T07:36:59.106Z",
+  "version": "1.11.26",
+  "notes": "- 스토어가 생겼다. MCP 서버 패키지를 목록에서 고르고, 실행될 내용을 확인한 뒤 설치·갱신·제거한다\n- 공식 스토어는 계정 기반 서버 스토어다. 무료 패키지는 로그인 없이 설치한다\n- 공식 스토어에 SMT MASTA 16.0.4 MCP 패키지가 있다\n- 스토어 주소(https 또는 폴더)를 출처로 등록해 사내 스토어를 쓴다\n- 설치한 MCP의 실행 설정이 승인한 값과 달라지면 연결 전에 다시 승인을 받는다\n- 패키지 만들기: 원본 폴더를 검증하고 시험 스토어·폴더·팀·공식 스토어로 만든다. 패키징 가이드를 앱 안의 창으로 본다\n- 공식 스토어 제출: 게시자 이름을 등록하고 약관에 동의한 뒤 제출한다. 내 게시물에서 검토 상태를 본다\n- 관리자 패널에 스토어 검토가 생겼다. 실행 내용·파일·경고를 보고 승인하거나 반려한다\n- 에이전트가 패키지를 만든다. 전역 스킬 store-packager와 패키징 도구가 생겼다\n- 유료 패키지는 가격 표시까지 구현했다. 결제와 구매는 미구현이다\n- 팀 공유가 생겼다. 팀을 만들고 초대로 참여한다. 팀의 저장소 PC가 암호화된 패키지를 보관하고 구성원이 받는다\n- MCP 서버와 패키지 폴더를 팀에 게시한다. 게시를 철회하고 철회를 취소한다\n- 제목 막대의 팀 화면에서 팀 패키지, 게시, 게시 작업을 본다. 구성원과 저장소 PC는 설정의 팀 패널에서 관리한다\n- 저장소 PC는 창을 닫아도 트레이에 남아 동작한다\n- 마크다운 편집기에 라이브 프리뷰가 생겼다. 커서 밖의 글은 서식이 적용된 모습으로 보이고 표·수식·링크 이동을 지원한다\n- 마크다운 아티팩트를 렌더 보기와 원문 보기로 나눴다. 전환해도 읽던 위치를 유지하고, 확대·축소와 Ctrl+S 저장을 지원한다\n- 메모 편집 영역을 확대·축소한다\n- 전체 세션 목록에서 새 대화를 시작한다. Current 세션 목록에서도 제목으로 검색한다\n- 모니터에서 완료된 세션을 누르면 목록에서 사라진다\n- 휴대폰 앱에 PC를 여러 대 등록하고 고른다. 외부 호스팅 없이 QR로 연결한다\n- Android 설치형 앱이 생겼다. 화면이 잠긴 동안에도 회의를 녹음한다. 데스크톱 설치본이 그 앱의 설치 파일을 제공한다\n- 번들 에이전트의 스킬을 배포본에 싣는다\n- 백엔드가 주기적으로 멈추던 시간을 줄였다\n- CLI 노드와 참여자 카드의 배지, 모델 선택에 상세 모델명을 표시한다\n- MFA를 등록한 계정은 코드 인증까지 마쳐 로그인한다\n- 수정: 터미널에서 Ctrl+V 한 번에 붙여넣기가 두 번 들어가던 문제\n- 수정: Windows에서 CPU 사용률이 틀리게 표시되던 문제\n- 수정: 실행 중에 등록·연결한 MCP 서버의 도구가 같은 실행에서 검색되지 않던 문제\n- 수정: 긴 명령줄이 MCP 설정 상세 창을 넘치던 문제\n- 수정: 새로 고침 뒤 현재 세션의 소유자 선택이 복원되지 않던 문제\n- 수정: 끝난 서브에이전트 호출의 응답이 등장 애니메이션을 반복하던 문제\n- 수정: 프로젝트 순서 저장이 겹치거나 실패하면 순서가 어긋나던 문제\n- 수정: 서버 오류의 내용 대신 Failed to fetch만 보이던 문제\n- 수정: 메모의 한글 입력에 맞춤법 검사 밑줄이 붙던 문제",
+  "pub_date": "2026-12-07T14:28:07.705Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFci9jUGJtaFljMG1kdVRnQmswWGY3c3diSnVkUGMxVEswbWlJMlNpak9BdGRlNldEd3NsQ21SeDd1amRMR29lQlFBWjJZelZWMi9oNVZRMXoxNmpTVFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NDMzODEyCWZpbGU6QWdlbnRMaW5rXzEuMi4wX3g2NC1zZXR1cC5leGUKUFhIUFc1OVl6WlV0cVdLYlFuYWFwcEpYTWNzd3hiS1F4dm9pL1BNcml5WjkyRFUzL2VzVXZhN3M2TmZML3kwcXJGenFwZ2t5ODhYc3JyQlFwNnhYQ3c9PQo=",
-      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.2.0/AgentLink_1.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcnpEV25tR1hxdHdwTC9ZRmI5K0grSWRvTlp4UUxDelVLclhlSTBWMEF3R1R2amwxa2RXaFFQcHVrQ3lkaWg4emRoWjJWdVdSTUVzTmJvck1RRmxBaEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUzNjgyCWZpbGU6QWdlbnRMaW5rXzEuMTEuMjZfeDY0LXNldHVwLmV4ZQpYNXBrdGZZUUx0aU56b2tLMmJtVnBMRFZ1dWhsR0Nid09WOGF6QjYwT1duNGN4QW53RVVGSUd6SHhmSWdSUTBDTkFaK2JOdGJOZEhpS2MwbkF5STJCZz09Cg==",
+      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.26/AgentLink_1.11.26_x64-setup.exe"
     }
   }
 }
