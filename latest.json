@@ -1,15 +1,11 @@
 {
-  "version": "1.11.29",
-  "notes": "- 업데이트를 받아 둔 뒤에도 더 높은 버전을 자동으로 확인한다. 업데이트 창을 열거나 업데이트 확인을 누르면 바로 다시 확인한다\n- 앱 아이콘을 밝은 그라데이션으로 바꿨다. 제목 표시줄의 연결선 색은 테마에 따라 달라진다\n- Mac에서 팀 저장소에 연결하지 못하던 문제를 수정했다. 기존 인증서를 그대로 사용할 수 있다\n- Mac에서 팀 캐시를 지울 때 폴더와 파일이 남는 문제를 수정했다\n- Mac에서 팀 저장소를 설치할 때 같은 이름의 기존 파일을 덮어쓰지 않는다\n- Mac에서 팀 파일 이름의 대소문자만 바꿔도 변경 내용이 반영된다",
-  "pub_date": "2026-12-17T03:00:16.593Z",
+  "version": "1.11.30",
+  "notes": "- 시험 스토어를 이 PC의 로그인 계정별로 분리했다. 목록에서 시험용 패키지를 구분할 수 있다\n- 시험판과 공식판의 내부 파일과 실행 설정을 비교한다. 생성 시각이나 설치 용량만 다르면 같은 버전의 공식 게시본으로 표시한다\n- 시험 패키지의 버전별 상태와 용량을 확인하고 선택한 파일만 삭제할 수 있다\n- 채팅에서 도구 실행을 승인하기 전에 실행 영향과 입력값을 확인할 수 있다. 스토어 설치와 시험판 정리 요청도 채팅에서 검토할 수 있다\n- 채팅에서 이미지와 긴 답변을 읽을 때 스크롤 위치가 바뀌는 문제를 수정했다. 코드 블록에 복사 버튼을 추가했다\n- 모바일에서 프로젝트와 에이전트 표시, 선택형 질문 입력, 녹음과 기기 관리를 개선했다\n- 실행 창을 반복해서 열고 닫을 때 파일 감시가 누적되는 문제를 수정했다",
+  "pub_date": "2026-12-21T08:35:12.826Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcnhPSDB4WjlLS0hJeHhaYlN3MzRVQStSZmZCZUhHaUt6TlhXazZaK2dqQ1IydWZRVUdjQjdtRzAybVdiMmg5b2QxZkhKcDFETmJPdW4xMEdBckFFcUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc2NDEwCWZpbGU6QWdlbnRMaW5rXzEuMTEuMjlfeDY0LXNldHVwLmV4ZQo4NGN3VkxMSFJER01KaW1YbW15bFJYdkw2U29kVERCcW5nTU16Y3ZZOGRiRitwdm9ra1hPUEt4TFIyNnE5UjNZb09ZRk5YK2hlZ21lRk1NbW8vOElCdz09Cg==",
-      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.29/AgentLink_1.11.29_x64-setup.exe"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcjJXejNYblBuK2NnMFk0K0FBRGtWM0UvN2pFdEloeVhxdkpGa3JWUW10MzVsRmpXYWhLY2pKVDF6Mm9DZFpscjBZdnB2c0N3czRKRVdOZzgvQU5RdVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg0MTI0CWZpbGU6QWdlbnRMaW5rLmFwcC50YXIuZ3oKcHVydldoK21YZEVRRUdJeVdEdnQ3YnhkcGRjOVBqVFNwZWV6OHc4Ykk0UnIvbG5SUmZ2Y2YxRnJqTUdvcGJKN1pSMGpzVlZIWGRrUDV0ekNKTkdvRGc9PQo=",
-      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.29/AgentLink_1.11.29_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcnptczhoYXZVdDVGTGR3RHEwZkdhM21IblVZdGZxcFRIWFZRQTRTUkp2L0JZckZnQUxSYWFPWi9ra2tTVDdnSXJ2clMzMFEyZjdiSTd1VjVrc01Wa3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQyMTAzCWZpbGU6QWdlbnRMaW5rXzEuMTEuMzBfeDY0LXNldHVwLmV4ZQo1ZzR6dUFIKzduZVNWeUFxNG1JWHhTdlMxa1BmZDdCQnNlaU82amdkQ1kzdEhEelZsWkxLSjQyZ29ldnlrcVd3VEtBQ3ROYWUydWtyVCtHNldtZ2lBUT09Cg==",
+      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.30/AgentLink_1.11.30_x64-setup.exe"
     }
   }
 }
