@@ -6,6 +6,10 @@
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcjZoSmtmM054SGl2R1lkMmpkc292cm56d1VZOC9xK25YU0tZNlBja1RTdGY0bjBSVCt2TFkvSU41UnF5NnNJRGZ3cURhemVHVmx6MlFMSmFvN3NSZmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg2OTU1CWZpbGU6QWdlbnRMaW5rXzEuMTEuMzFfeDY0LXNldHVwLmV4ZQpMRXZ0VEFPaUZIbWhyZnJjVWdkaWMrOEtKL0oxaW5GUDNDMjlBZDVzNTN3Y2FMeGdwWEVXYUJraUI5Y3l2OVpDb2dCUXBlUkJMZDIzcjFxV0VMT0dEUT09Cg==",
       "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.31/AgentLink_1.11.31_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcitSZUN3N3QxWlVDS3lPa044VDhPa2x1a2pnQnpGRFFCMHhXTTkyOVQ0MEYvbDBrVSthTVVxSW1DQTBXVmdacFpUQVpJU282bFlFWEppcldpenZYMEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkwNDQyCWZpbGU6QWdlbnRMaW5rLmFwcC50YXIuZ3oKbGtXYTYxdEVQYW41eXIxOFFJcmw4anZ5K0Y1a2lRWGRLTTZNdTRYcEdOSFh0L1d1RStHZmpLR3h5YnNaTFZWYzUvSWpmMWs2d1lxTlFrUnhyWDFlQlE9PQo=",
+      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.31/AgentLink_1.11.31_aarch64.app.tar.gz"
     }
   }
 }
