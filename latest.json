@@ -1,15 +1,11 @@
 {
-  "version": "1.11.31",
-  "notes": "- 보안 수정: 악성 PDF나 웹 응답을 읽을 때 PC에서 코드가 실행되거나 메모리가 손상될 수 있던 문제를 수정했다. 바로 업데이트하는 것을 권장한다\n- 보안 수정: 반복 노드의 조건식에서 앞 노드의 출력이 코드로 실행될 수 있던 문제를 수정했다. 조건식에는 비교·논리·산술과 일부 문자열 함수만 쓸 수 있다\n- 장기 기억을 추가했다. 대화에서 확인한 선호와 결정을 저장해 다음 대화에 전달한다. 설정에서 기억을 보고, 고치고, 지우고, 끌 수 있다\n- 모델을 고를 때 계열의 최신 모델을 선택할 수 있다. 새 모델이 나오면 앱을 업데이트하지 않아도 그 모델로 실행한다. 새 모델이 거절되면 직전 모델로 실행하고 화면에 표시한다\n- 모델 목록과 단가를 1시간마다 확인해 갱신한다. Claude Opus 5.6과 Sonnet 5.6을 추가했고, 종료된 모델을 쓰던 기본값을 현재 모델로 바꿨다\n- 비용 계산에 긴 입력의 할증 단가, 캐시 쓰기, 추론 토큰을 반영했다. 이전 버전보다 비용이 높게 표시될 수 있다\n- 대화를 바꿀 때 화면이 더 빨리 나타난다. 바꾼 직후 스크롤이 움직이던 문제를 수정했다\n- 모바일에서 대화마다 노드별 모델과 추론 강도를 고를 수 있다. 새 세션의 프로젝트와 에이전트 목록에 아이콘을 표시하고, 긴 질문 선택지가 화면 밖으로 넘치던 문제를 수정했다\n- 휴대폰 실행 탭에서 같은 대화의 실행을 묶어 보여 준다. 질문의 필수 항목을 표시하고, 도구의 실패와 취소를 구분한다. 긴 대화는 최근 내용부터 불러온다\n- 녹음하는 동안 채팅 입력창에 받아쓰기 결과를 표시한다. 완료된 회의를 다시 변환할 수 있다\n- 빌더에서 노드를 놓을 때 주변 노드에 맞춰 정렬한다. 노드에 모델과 추론 강도를 함께 표시하고, 연결선이 노드를 지나지 않게 했다\n- 스토어에 다운로드 수, 좋아요, 댓글과 신고 기능을 추가했다\n- 휴대폰과 모니터의 승인 화면에 도구 입력값을 표시한다\n- 도구 호출 한도에 도달한 뒤 모델 호출이 실패해도 완료로 표시되던 문제를 수정했다",
-  "pub_date": "2026-12-24T04:36:05.419Z",
+  "version": "1.11.32",
+  "notes": "- 기본 제공 에이전트 5종(Link, Coding Agent, Deep Research Agent, Claude Code, Codex)의 모델을 계열의 최신 모델로 바꿨다. Coding Agent의 Reviewer와 Codex는 추론 강도를 높음으로 올렸다. 기존 설치에서는 에이전트 업데이트를 승인하면 적용된다\n- 백그라운드로 맡긴 작업이 끝났는데 작업 목록에 실행 중으로 남던 문제를 수정했다. 정지한 작업은 완료와 구분해 표시한다\n- Antigravity에서 고른 모델과 관계없이 기본 모델로 실행되던 문제를 수정했다. 모델과 추론 강도를 따로 고를 수 있다\n- iPhone과 Android의 홈 화면 앱에 등록된 PC가 없으면 PC 연결 화면을 표시한다. QR을 스캔하거나 연결 주소를 붙여 넣어 등록한다\n- Mac에서 모바일 연결에 필요한 Tailscale을 설정 화면에서 설치할 수 있다. 이미 설치한 Tailscale 앱도 자동으로 찾는다\n- Mac 파일 탐색기에서 Finder와 파일을 복사하고 붙여 넣을 수 있다. 단축키를 Mac 방식으로 바꿨다",
+  "pub_date": "2026-12-24T06:41:41.706Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcjZoSmtmM054SGl2R1lkMmpkc292cm56d1VZOC9xK25YU0tZNlBja1RTdGY0bjBSVCt2TFkvSU41UnF5NnNJRGZ3cURhemVHVmx6MlFMSmFvN3NSZmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg2OTU1CWZpbGU6QWdlbnRMaW5rXzEuMTEuMzFfeDY0LXNldHVwLmV4ZQpMRXZ0VEFPaUZIbWhyZnJjVWdkaWMrOEtKL0oxaW5GUDNDMjlBZDVzNTN3Y2FMeGdwWEVXYUJraUI5Y3l2OVpDb2dCUXBlUkJMZDIzcjFxV0VMT0dEUT09Cg==",
-      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.31/AgentLink_1.11.31_x64-setup.exe"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcitSZUN3N3QxWlVDS3lPa044VDhPa2x1a2pnQnpGRFFCMHhXTTkyOVQ0MEYvbDBrVSthTVVxSW1DQTBXVmdacFpUQVpJU282bFlFWEppcldpenZYMEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkwNDQyCWZpbGU6QWdlbnRMaW5rLmFwcC50YXIuZ3oKbGtXYTYxdEVQYW41eXIxOFFJcmw4anZ5K0Y1a2lRWGRLTTZNdTRYcEdOSFh0L1d1RStHZmpLR3h5YnNaTFZWYzUvSWpmMWs2d1lxTlFrUnhyWDFlQlE9PQo=",
-      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.31/AgentLink_1.11.31_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMGdlelZGRTNFcjFjeWVvalZyREVYZXFzUWFBRDZXNDhKMnZXVGlUWmQ0Y3N2eTg0c0JWSFVYNlpXcGtHeG40dUVBaFo1MFd2dXBNOE5vOVUzZlpjTDZCa2daTkU5SVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk0NDk1CWZpbGU6QWdlbnRMaW5rXzEuMTEuMzJfeDY0LXNldHVwLmV4ZQpmdGpKdUJSazlYN1QzejJYNnVOTTFXeXd4Qm1rMmo2YVIzUmJ4SlpOSjV2Qit1QTB1a1g5alhvSkxsc1F0TFJWclg1SU9jLzVWYzI5U3V6OXM5c2ZBQT09Cg==",
+      "url": "https://github.com/sckim-ai/AgentLink-releases/releases/download/v1.11.32/AgentLink_1.11.32_x64-setup.exe"
     }
   }
 }
